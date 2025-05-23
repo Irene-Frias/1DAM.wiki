@@ -18,7 +18,7 @@ EN PROCESO DE CREACIÓN
 
 ---
 
-* [Manipulación de Datos](hhttps://github.com/Irene-Frias/1DAM/wiki/Manipulaci%C3%B3n-de-datos)
+* [Manipulación de Datos](https://github.com/Irene-Frias/1DAM/wiki/Manipulaci%C3%B3n-de-datos)
 * [PL-SQL](https://github.com/Irene-Frias/1DAM/wiki/PL%E2%80%90SQL)
  
 
