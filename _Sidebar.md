@@ -3,23 +3,23 @@ EN PROCESO DE CREACIÓN
 ## **Base de datos**
 </br>
 
-* [Inicio a Bases de Datos](https://github.com/Irene-Frias/1DAM-Cross-Platform-Application-Development/wiki/Inicio-a-Base-de-Datos)
-* [Los Sistemas de Almacenamiento de la Información](https://github.com/Irene-Frias/1DAM-Cross-Platform-Application-Development/wiki/Los-Sistemas-de-Almacenamiento-de-la-Informaci%C3%B3n)
+* [Inicio a Bases de Datos](https://github.com/Irene-Frias/1DAM/wiki/Inicio-a-Base-de-Datos)
+* [Los Sistemas de Almacenamiento de la Información](https://github.com/Irene-Frias/1DAM/wiki/Los-Sistemas-de-Almacenamiento-de-la-Informaci%C3%B3n)
 
 ---
 
-* [Diseño Lógico Relacional](https://github.com/Irene-Frias/1DAM-Cross-Platform-Application-Development/wiki/Dise%C3%B1o-L%C3%B3gico-Relacional)
-     * [Modelo Conceptual](https://github.com/Irene-Frias/1DAM-Cross-Platform-Application-Development/wiki/Modelo-Conceptual)
-     * [Modelo Relacional](https://github.com/Irene-Frias/1DAM-Cross-Platform-Application-Development/wiki/Modelo-Relacional)
-     * [Transformación del Modelo Conceptual E/R al Modelo Lógico Relacional](https://github.com/Irene-Frias/1DAM-Cross-Platform-Application-Development/wiki/Transformaci%C3%B3n-del-Modelo-Conceptual-E-R-al-Modelo-L%C3%B3gico-Relacional)
-     * [Normalización](https://github.com/Irene-Frias/1DAM-Cross-Platform-Application-Development/wiki/Normalizaci%C3%B3n)
-* [Diseño Físico Relacional](https://github.com/Irene-Frias/1DAM-Cross-Platform-Application-Development/wiki/Dise%C3%B1o-F%C3%ADsico-Relacional)
-* [Realización de Consultas](https://github.com/Irene-Frias/1DAM-Cross-Platform-Application-Development/wiki/Realizaci%C3%B3n-de-Consultas)
+* [Diseño Lógico Relacional](https://github.com/Irene-Frias/1DAM/wiki/Dise%C3%B1o-L%C3%B3gico-Relacional)
+     * [Modelo Conceptual](https://github.com/Irene-Frias/1DAM/wiki/Modelo-Conceptual)
+     * [Modelo Relacional](https://github.com/Irene-Frias/1DAM/wiki/Modelo-Relacional)
+     * [Transformación del Modelo Conceptual E/R al Modelo Lógico Relacional](https://github.com/Irene-Frias/1DAM/wiki/Transformaci%C3%B3n-del-Modelo-Conceptual-E-R-al-Modelo-L%C3%B3gico-Relacional)
+     * [Normalización](https://github.com/Irene-Frias/1DAM/wiki/Normalizaci%C3%B3n)
+* [Diseño Físico Relacional](https://github.com/Irene-Frias/1DAM/wiki/Dise%C3%B1o-F%C3%ADsico-Relacional)
+* [Realización de Consultas](https://github.com/Irene-Frias/1DAM/wiki/Realizaci%C3%B3n-de-Consultas)
 
 ---
 
-* [Manipulación de Datos](https://github.com/Irene-Frias/1DAM-Cross-Platform-Application-Development/wiki/Manipulaci%C3%B3n-de-datos)
-* [PL-SQL](https://github.com/Irene-Frias/1DAM-Cross-Platform-Application-Development/wiki/PL%E2%80%90SQL)
+* [Manipulación de Datos](hhttps://github.com/Irene-Frias/1DAM/wiki/Manipulaci%C3%B3n-de-datos)
+* [PL-SQL](https://github.com/Irene-Frias/1DAM/wiki/PL%E2%80%90SQL)
  
 
 <br>
