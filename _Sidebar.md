@@ -30,17 +30,17 @@ EN PROCESO DE CREACIÓN
 ## **Lenguaje de Marcas y Sistemas de Gestión de Información**
 </br>
 
-* [Inicio a Lenguaje de Marcas y Sistemas de Gestión de Información](https://github.com/Irene-Frias/Markup-Language/wiki/Inicio-a-Lenguaje-de-Marcas)
-* [Guía XML](https://github.com/Irene-Frias/Markup-Language/wiki/Introducci%C3%B3n-a-XML)
-* [Guía Básica de HTML](https://github.com/Irene-Frias/Markup-Language/wiki/Gu%C3%ADa-B%C3%A1sica-de-HTML)
-* [Guía Visual CSS](https://github.com/Irene-Frias/Markup-Language/wiki/Gu%C3%ADa-Visual-CSS)
-* [Guía JavaScript](https://github.com/Irene-Frias/Markup-Language/wiki/Gu%C3%ADa-de-JavaScript)
-     * [Guía DOM](https://github.com/Irene-Frias/Markup-Language/wiki/Gu%C3%ADa-del-DOM)
-     * [Guía JSON](https://github.com/Irene-Frias/Markup-Language/wiki/Gu%C3%ADa-de-JSON)
-* [Guía Validación de Documentos XML](https://github.com/Irene-Frias/Markup-Language/wiki/Validaci%C3%B3n-de-documentos-XML)
-     * [Guía DTD](https://github.com/Irene-Frias/Markup-Language/wiki/Gu%C3%ADa-de-DTD)
-     * [Guía XML Schema](https://github.com/Irene-Frias/Markup-Language/wiki/Gu%C3%ADa-de-XML-Schema)
-* [Guía Transformaciones de Documentos XSLT](https://github.com/Irene-Frias/Markup-Language/wiki/Gu%C3%ADa-XSLT-Transformaciones)
+* [Inicio a Lenguaje de Marcas y Sistemas de Gestión de Información](https://github.com/Irene-Frias/1DAM/wiki/Inicio-a-Lenguaje-de-Marcas)
+* [Guía XML](https://github.com/Irene-Frias/1DAM/wiki/Introducci%C3%B3n-a-XML)
+* [Guía Básica de HTML](https://github.com/Irene-Frias/1DAM/wiki/Gu%C3%ADa-B%C3%A1sica-de-HTML)
+* [Guía Visual CSS](https://github.com/Irene-Frias/1DAM/wiki/Gu%C3%ADa-Visual-CSS)
+* [Guía JavaScript](https://github.com/Irene-Frias/1DAM/wiki/Gu%C3%ADa-de-JavaScript)
+     * [Guía DOM](https://github.com/Irene-Frias/1DAM/wiki/Gu%C3%ADa-del-DOM)
+     * [Guía JSON](https://github.com/Irene-Frias/1DAM/wiki/Gu%C3%ADa-de-JSON)
+* [Guía Validación de Documentos XML](https://github.com/Irene-Frias/1DAM/wiki/Validaci%C3%B3n-de-documentos-XML)
+     * [Guía DTD](https://github.com/Irene-Frias/1DAM/wiki/Gu%C3%ADa-de-DTD)
+     * [Guía XML Schema](https://github.com/Irene-Frias/1DAM/wiki/Gu%C3%ADa-de-XML-Schema)
+* [Guía Transformaciones de Documentos XSLT](https://github.com/Irene-Frias/1DAM/wiki/Gu%C3%ADa-XSLT-Transformaciones)
 
 
 <br>
