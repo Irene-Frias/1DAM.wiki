@@ -49,12 +49,24 @@ Para el borrado consiste en permitir borrar una tupla de la relación, a las que
 8. **Disparadores (TIGGER):** al contrario que el resto de restricciones vistas en las que se rechaza la operación si no se cumple la condición, en caso de los disparadores la acción especificada se ejecuta siempre y cuando se cumpla la condición. 
 Los disparadores son procedimientos especiales que ayudan al diseñador de la base de datos a recoger aquellos supuestos semánticos, donde no se han podido recoger en el modelo conceptual.
 
+De manera informal tiene las siguientes equivalencias:
+- Relación     ............ Tabla 
+- Tupla        ............ Fila o Registro
+- Cardinalidad ............ Número de filas
+- Atributo     ............ Columna o campo
+- Grado        ............ Número de columnas
+- Dominio      ............ Conjunto de valores permitidos
+
 
 # 2. Representación del modelo relacional
 ## 2.1 Representación textual del modelo relacional
+La representación textual se da una lista con las relaciones y sus atributos. Mediante flechas se indica a qué relación corresponde una clave foránea.
 
+Algunas representaciones que se pueden encontrar son:
 
+- Resaltar en negrita y subrayando la clave principal. Resaltar con línea discontinua la clave alternativa. Utilizar las flechas entre las claves ajenas y primarias.
 
+En cualquier caso por claridad no especificaremos la obligatoriedad u opcionalidad de los atributos ni tampoco las acciones asociadas a las claves ajenas en las operaciones de modificación y borrado.
 
 
 
