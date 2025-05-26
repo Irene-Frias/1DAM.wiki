@@ -229,6 +229,9 @@ Existen dos formas principales de redundancia:
 ## 4.2 Propiedades deseables de un diagrama E/R
 - **Completitud:**
 - **Corrección:**
-
+- **Minimalidad:**
+- **Sencillez:**
+- **Legibilidad:**
+- **Escalabilidad:**
 
 
