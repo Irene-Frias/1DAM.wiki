@@ -113,6 +113,14 @@ Cuando existe un atributo multievaluado que representa en un tiempo su transform
 
 # 2. El modelo relacional y los SGBD 
 
+Hay que tener en cuenta en el modelo relacional mediante chacks, aserciones o disparadores:
+
+- Cardinalidades como son mínimas 1, interrelaciones N:M incluyendo la restricción NOT NULL.
+- Cardinalidades máximas conocidas en interrelaciones binarias N:M y 1:N e interrelaciones ternarias.
+- Exclusividad en las generaciones.
+- Atributos derivados.
+- Exclusividad entre interrelaciones.
+- Atributos multivaluados obligatorios.
 
 
 
