@@ -15,7 +15,7 @@ EN PROCESO DE CREACIÓN
      * [Normalización](https://github.com/Irene-Frias/1DAM/wiki/Normalizaci%C3%B3n)
 * [Diseño Físico Relacional](https://github.com/Irene-Frias/1DAM/wiki/Dise%C3%B1o-F%C3%ADsico-Relacional)
 * [Realización de Consultas](https://github.com/Irene-Frias/1DAM/wiki/Realizaci%C3%B3n-de-Consultas)
-
+     * [Guía PL-SQL](https://github.com/Irene-Frias/1DAM/wiki/Gu%C3%ADa-PL%E2%80%90SQL)
 ---
 
 * [Manipulación de Datos](https://github.com/Irene-Frias/1DAM/wiki/Manipulaci%C3%B3n-de-datos)
