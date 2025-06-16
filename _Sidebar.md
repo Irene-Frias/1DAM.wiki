@@ -1,4 +1,4 @@
-# Primer Curso 
+# PRIMER CURSO 
 EN PROCESO DE CREACIÓN
 ## **Base de datos**
 </br>
@@ -35,6 +35,10 @@ EN PROCESO DE CREACIÓN
      * [Guía XML Schema](https://github.com/Irene-Frias/1DAM/wiki/Gu%C3%ADa-de-XML-Schema)
 * [Guía Transformaciones de Documentos XSLT](https://github.com/Irene-Frias/1DAM/wiki/Gu%C3%ADa-XSLT-Transformaciones)
 
+</br>
+
+# SEGUNDO CURSO
 
 <br>
 </br>
+
